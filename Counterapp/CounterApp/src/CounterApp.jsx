@@ -14,7 +14,7 @@ this.setState({ count: this.state.count -1 });
 render() {
 return (
 <div><h1>Counter {this.state.count}</h1>
-<button onClick={this.increment}>Increment</button>
+<button onClick={this.decrement}>Decrement</button>
 <button onClick={this.reset}>Reset</button>
 <button onClick={this.decrement}>Decrement</button>
 </div>
